@@ -1,0 +1,35 @@
+{
+  "asset_count": 1,
+  "file_count": 1,
+  "assets": [
+    {
+      "name": "Metallic BSDF+",
+      "id_type": "NODETREE",
+      "files": [
+        "Metallic_BSDF+_V1.4.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "meta": {
+        "catalog_id": "880e0b40-7243-4f32-89dd-e91cc584383d",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 0
+          }
+        ]
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "Metallic_BSDF+_V1.4.blend",
+      "size_in_bytes": 17274158,
+      "hash": "SHA256:024c5452d7fcfd371a38167ef65baaee33863e2ba554659e1ae509e722f8bd3e",
+      "blender_version": "5.2.31",
+      "url": "Metallic_BSDF%2B_V1.4.blend"
+    }
+  ]
+}

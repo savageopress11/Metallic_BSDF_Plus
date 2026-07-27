@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "asset_size_bytes": 17274158,
+  "asset_count": 1,
+  "file_count": 1,
+  "pages": [
+    {
+      "url": "_v1/assets-00000.json",
+      "hash": "SHA256:672077bb90e66108ffeaeed8685edc274b8a4938cc54bc20c55064756cf9a7dd"
+    }
+  ],
+  "catalogs": [
+    {
+      "path": "Metallic_BSDF+",
+      "uuids": [
+        "880e0b40-7243-4f32-89dd-e91cc584383d"
+      ],
+      "simple_name": "Metallic_BSDF+"
+    }
+  ]
+}
